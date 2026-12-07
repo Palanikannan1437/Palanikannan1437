@@ -55,8 +55,8 @@ Here are some ideas to get you started:
 
 <!--START_SECTION:activity-->
 
-1. 💪 Opened PR [#222](https://github.com/Ataraxy-Labs/weave/pull/222) in [Ataraxy-Labs/weave](https://github.com/Ataraxy-Labs/weave)
-2. 💪 Opened PR [#547](https://github.com/Ataraxy-Labs/sem/pull/547) in [Ataraxy-Labs/sem](https://github.com/Ataraxy-Labs/sem)
+1. 🎉 Merged PR [#2](https://github.com/Ataraxy-Labs/flint/pull/2) in [Ataraxy-Labs/flint](https://github.com/Ataraxy-Labs/flint)
+2. 💪 Opened PR [#2](https://github.com/Ataraxy-Labs/flint/pull/2) in [Ataraxy-Labs/flint](https://github.com/Ataraxy-Labs/flint)
 3. 🔒 Closed issue [#478](https://github.com/Ataraxy-Labs/sem/issues/478) in [Ataraxy-Labs/sem](https://github.com/Ataraxy-Labs/sem)
 4. 🔒 Closed issue [#455](https://github.com/Ataraxy-Labs/sem/issues/455) in [Ataraxy-Labs/sem](https://github.com/Ataraxy-Labs/sem)
 5. 🔒 Closed issue [#479](https://github.com/Ataraxy-Labs/sem/issues/479) in [Ataraxy-Labs/sem](https://github.com/Ataraxy-Labs/sem)
