@@ -55,11 +55,11 @@ Here are some ideas to get you started:
 
 <!--START_SECTION:activity-->
 
-1. 🚀 Published release [Bloody Kernel 0.1.2](https://github.com/Ataraxy-Labs/bloodykernel/releases/tag/v0.1.2) in [Ataraxy-Labs/bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel)
-2. 🔒 Closed issue [#3](https://github.com/Ataraxy-Labs/bloodykernel/issues/3) in [Ataraxy-Labs/bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel)
-3. 🗣 Commented on [#3](https://github.com/Ataraxy-Labs/bloodykernel/issues/3#issuecomment-8214906548) in [Ataraxy-Labs/bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel)
-4. 🗣 Commented on [#1](https://github.com/Ataraxy-Labs/bloodykernel/issues/1#issuecomment-8212671316) in [Ataraxy-Labs/bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel)
-5. 🗣 Commented on [#2](https://github.com/Ataraxy-Labs/bloodykernel/issues/2#issuecomment-8212670809) in [Ataraxy-Labs/bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel)
+1. 🚀 Published release [Bloody Kernel 0.1.4](https://github.com/Ataraxy-Labs/bloodykernel/releases/tag/v0.1.4) in [Ataraxy-Labs/bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel)
+2. 🚀 Published release [Bloody Kernel 0.1.3](https://github.com/Ataraxy-Labs/bloodykernel/releases/tag/v0.1.3) in [Ataraxy-Labs/bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel)
+3. 🚀 Published release [Bloody Kernel 0.1.2](https://github.com/Ataraxy-Labs/bloodykernel/releases/tag/v0.1.2) in [Ataraxy-Labs/bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel)
+4. 🔒 Closed issue [#3](https://github.com/Ataraxy-Labs/bloodykernel/issues/3) in [Ataraxy-Labs/bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel)
+5. 🗣 Commented on [#3](https://github.com/Ataraxy-Labs/bloodykernel/issues/3#issuecomment-8214906548) in [Ataraxy-Labs/bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel)
 <!--END_SECTION:activity-->
 
 
