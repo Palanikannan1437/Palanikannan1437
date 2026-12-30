@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 <!--START_SECTION:activity-->
 
-1. 🎉 Merged PR [#2](https://github.com/Ataraxy-Labs/flint/pull/2) in [Ataraxy-Labs/flint](https://github.com/Ataraxy-Labs/flint)
-2. 💪 Opened PR [#2](https://github.com/Ataraxy-Labs/flint/pull/2) in [Ataraxy-Labs/flint](https://github.com/Ataraxy-Labs/flint)
-3. 🔒 Closed issue [#478](https://github.com/Ataraxy-Labs/sem/issues/478) in [Ataraxy-Labs/sem](https://github.com/Ataraxy-Labs/sem)
-4. 🔒 Closed issue [#455](https://github.com/Ataraxy-Labs/sem/issues/455) in [Ataraxy-Labs/sem](https://github.com/Ataraxy-Labs/sem)
+1. 🗣 Commented on [#1](https://github.com/Ataraxy-Labs/bloodykernel/issues/1#issuecomment-8212671316) in [Ataraxy-Labs/bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel)
+2. 🗣 Commented on [#2](https://github.com/Ataraxy-Labs/bloodykernel/issues/2#issuecomment-8212670809) in [Ataraxy-Labs/bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel)
+3. 🔒 Closed issue [#1](https://github.com/Ataraxy-Labs/bloodykernel/issues/1) in [Ataraxy-Labs/bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel)
+4. 🔒 Closed issue [#2](https://github.com/Ataraxy-Labs/bloodykernel/issues/2) in [Ataraxy-Labs/bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel)
 5. 🔒 Closed issue [#479](https://github.com/Ataraxy-Labs/sem/issues/479) in [Ataraxy-Labs/sem](https://github.com/Ataraxy-Labs/sem)
 <!--END_SECTION:activity-->
 
